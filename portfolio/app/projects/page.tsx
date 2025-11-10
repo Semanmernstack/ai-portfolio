@@ -183,7 +183,7 @@ export default function ProjectsPage() {
       type: "Full Stack",
       platform: "Web",
       description:
-        "Full-featured email client with advanced filtering, search, and organization capabilities.",
+        "Full-featured email client with advanced filtering, search, and organization capabilities..",
       detailedDescription:
         "Replicated Gmail's core functionality with modern UI/UX, including email composition, threading, labels, and powerful search features using Redux Toolkit for state management.",
       icon: Mail,
