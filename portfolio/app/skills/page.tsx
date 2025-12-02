@@ -375,7 +375,7 @@ export default function SkillsPage() {
   };
 
   return (
-    <div className="min-h-screen bg-linear-to-br from-slate-50 via-indigo-50 to-purple-50">
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-indigo-50 to-purple-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <motion.div
           initial={{ opacity: 0, y: -30 }}
@@ -429,7 +429,7 @@ export default function SkillsPage() {
                 variants={itemVariants}
                 className="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100"
               >
-                <div className={`bg-linear-to-r ${skillGroup.color} p-6`}>
+                <div className={`bg-gradient-to-r ${skillGroup.color} p-6`}>
                   <div className="flex items-center space-x-3">
                     <div className="bg-white bg-opacity-20 backdrop-blur-sm p-3 rounded-lg">
                       <Icon className="w-8 h-8 text-white" />
@@ -483,7 +483,7 @@ export default function SkillsPage() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6 }}
-          className="mt-12 bg-linear-to-r from-indigo-600 to-purple-600 rounded-2xl shadow-xl p-8 text-white"
+          className="mt-12 bg-gradient-to-r from-indigo-600 to-purple-600 rounded-2xl shadow-xl p-8 text-white"
         >
           <div className="text-center">
             <Sparkles className="w-12 h-12 mx-auto mb-4" />

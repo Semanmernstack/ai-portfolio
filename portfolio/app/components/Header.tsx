@@ -152,7 +152,7 @@ export default function Header() {
           {/* Logo */}
           <Link href="/">
             <motion.div
-              className="text-2xl font-bold bg-linear-to-r from-blue-400 to-amber-300 bg-clip-text text-transparent cursor-pointer"
+              className="text-2xl font-bold bg-gradient-to-r from-blue-400 to-amber-300 bg-clip-text text-transparent cursor-pointer"
               whileHover={{ scale: 1.05 }}
             >
               OAM

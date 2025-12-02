@@ -71,7 +71,7 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="min-h-screen bg-linear-to-br from-slate-50 via-blue-50 to-indigo-50">
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <motion.div
           initial={{ opacity: 0, y: -30 }}
@@ -84,7 +84,7 @@ export default function ContactPage() {
           </h1>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
             I'm currently seeking new opportunities. Let's connect and discuss
-            how I can add value to your team.
+            how I can add value to your team...
           </p>
         </motion.div>
 
@@ -146,7 +146,7 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-1">Email</h3>
                     <a
-                      href="mailto:your.email@example.com"
+                      href="mailto:your.abejidemustapha@gmail.com"
                       className="text-gray-600 hover:text-indigo-600 transition-colors"
                     >
                       abejidemustapha@gmail.com
@@ -156,7 +156,7 @@ export default function ContactPage() {
               </div>
             </div>
 
-            <motion.div className="bg-linear-to-br from-indigo-600 to-blue-600 rounded-2xl shadow-lg p-8 text-white">
+            <motion.div className="bg-gradient-to-br from-indigo-600 to-blue-600 rounded-2xl shadow-lg p-8 text-white">
               <h3 className="text-xl font-bold mb-4">Let's Connect!</h3>
               <p className="text-indigo-100 mb-4">
                 I'm actively seeking new opportunities and would love to discuss
@@ -261,7 +261,7 @@ export default function ContactPage() {
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
                   onClick={handleSubmit}
-                  className="w-full bg-linear-to-r from-indigo-600 to-blue-600 text-white font-semibold py-4 rounded-lg hover:from-indigo-700 hover:to-blue-700 transition-all shadow-md flex items-center justify-center space-x-2"
+                  className="w-full bg-gradient-to-r from-indigo-600 to-blue-600 text-white font-semibold py-4 rounded-lg hover:from-indigo-700 hover:to-blue-700 transition-all shadow-md flex items-center justify-center space-x-2"
                 >
                   <span>Send Message</span>
                   <Send className="w-5 h-5" />

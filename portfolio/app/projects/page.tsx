@@ -418,7 +418,7 @@ export default function ProjectsPage() {
   };
 
   return (
-    <div className="min-h-screen bg-linear-to-br from-slate-50 via-blue-50 to-indigo-50">
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <motion.div
           initial={{ opacity: 0, y: -30 }}
@@ -449,7 +449,7 @@ export default function ProjectsPage() {
               onClick={() => setFilterCategory(category)}
               className={`px-6 py-3 rounded-full font-semibold transition-all ${
                 filterCategory === category
-                  ? "bg-linear-to-r from-indigo-600 to-purple-600 text-white shadow-lg"
+                  ? "bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-lg"
                   : "bg-white text-gray-700 hover:bg-gray-50 shadow"
               }`}
             >
@@ -475,7 +475,7 @@ export default function ProjectsPage() {
                 onClick={() => setSelectedProject(project)}
               >
                 <div
-                  className={`bg-linear-to-r ${project.gradient} p-6 relative overflow-hidden`}
+                  className={`bg-gradient-to-r ${project.gradient} p-6 relative overflow-hidden`}
                 >
                   <div className="absolute top-0 right-0 w-32 h-32 bg-white opacity-10 rounded-full -mr-16 -mt-16"></div>
                   <div className="relative z-10">
@@ -536,7 +536,7 @@ export default function ProjectsPage() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.4 }}
-          className="bg-linear-to-r from-indigo-600 to-purple-600 rounded-2xl shadow-xl p-8 text-white"
+          className="bg-gradient-to-r from-indigo-600 to-purple-600 rounded-2xl shadow-xl p-8 text-white"
         >
           <div className="grid md:grid-cols-3 gap-8 text-center">
             <div>
@@ -575,7 +575,7 @@ export default function ProjectsPage() {
               onClick={(e) => e.stopPropagation()}
             >
               <div
-                className={`bg-linear-to-r ${selectedProject.gradient} p-8 relative`}
+                className={`bg-gradient-to-r ${selectedProject.gradient} p-8 relative`}
               >
                 <button
                   onClick={() => setSelectedProject(null)}
@@ -650,7 +650,7 @@ export default function ProjectsPage() {
                 </div>
 
                 <div
-                  className={`bg-linear-to-r ${selectedProject.bgGradient} p-6 rounded-xl border-2 border-gray-200`}
+                  className={`bg-gradient-to-r ${selectedProject.bgGradient} p-6 rounded-xl border-2 border-gray-200`}
                 >
                   <h3 className="text-xl font-bold text-gray-900 mb-2 flex items-center">
                     <BarChart3 className="w-6 h-6 mr-2 text-indigo-600" />
